@@ -4,7 +4,7 @@ To send SMS, you first initialise a BulkSMSer object:
 
 `var bulkSMSer = new BulkSMSer("username", "password");`
 
-The add this command to send message:
+Add this statement to send an SMS to any mobile:
 
 `bulkSMSer.SendSMS("Test message", "2701234567");`
 
