@@ -15,3 +15,7 @@ To retrieve profile information, you simply make this call:
 If you don't have an account with Bulk SMS yet, you can signup for it on Bulk SMS website -> [https://www.bulksms.com/](https://www.bulksms.com/). They will give you some credits that you can use to test with.
 
 This library will be extended in future to include other API calls currently not covered. These are the only API calls that I am making using Bulk SMS at the moment.
+
+Libabry also available as a Nuget package. 
+
+To install it, simply run this nuget command on **Install-Package Recurso.BulkSMS**.
