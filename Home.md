@@ -2,7 +2,7 @@ BulkSMS is an open source .NET Standard library for sending SMSes using Bulk SMS
 
 To send SMS, you first initialise a BulkSMSer object:
 
-`var bulkSMSer = new BulkSMSer("username", "passord");`
+`var bulkSMSer = new BulkSMSer("username", "password");`
 
 The add this command to send message:
 
