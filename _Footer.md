@@ -1,0 +1,1 @@
+_Please Note: I am not affiliated to Bulk SMS. I am only a user of the service and only sharing code because someone might find it useful for sending SMSes using Bulk SMS._
