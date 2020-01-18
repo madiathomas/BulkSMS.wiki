@@ -1,4 +1,4 @@
-## BulkSMS
+## Welcome to BulkSMS Wiki!
 
 BulkSMS is an open source .NET Standard library for sending SMSes using Bulk SMS. It is very simple to use. It is using RestSharp to make HTTP calls to the Bulk SMS API in the background.
 
@@ -6,13 +6,16 @@ BulkSMS is an open source .NET Standard library for sending SMSes using Bulk SMS
 
 #### To send SMS, you first initialise a BulkSMSer object:
 
-`var bulkSMSer = new BulkSMSer("username", "password");`
-
-`bulkSMSer.SendSMS("Test message", "2701234567");`
+```csharp
+var bulkSMSer = new BulkSMSer("username", "password");
+bulkSMSer.SendSMS("Test message", "2701234567");
+```
 
 #### To retrieve profile information, you simply make this call:
 
-`bulkSMSer.GetProfile();`
+```csharp
+bulkSMSer.GetProfile();
+```
 
 ### Bulk SMS Account
 
